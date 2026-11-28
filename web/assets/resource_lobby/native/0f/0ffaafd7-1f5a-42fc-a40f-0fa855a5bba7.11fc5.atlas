@@ -1,0 +1,90 @@
+
+dh.png
+size: 984,465
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Y1
+  rotate: true
+  xy: 869, 103
+  size: 64, 68
+  orig: 64, 68
+  offset: 0, 0
+  index: -1
+Y2
+  rotate: true
+  xy: 909, 53
+  size: 48, 29
+  orig: 48, 29
+  offset: 0, 0
+  index: -1
+Y3
+  rotate: true
+  xy: 939, 121
+  size: 46, 40
+  orig: 46, 40
+  offset: 0, 0
+  index: -1
+Y4
+  rotate: true
+  xy: 810, 46
+  size: 56, 57
+  orig: 56, 57
+  offset: 0, 0
+  index: -1
+Y5
+  rotate: false
+  xy: 940, 51
+  size: 37, 25
+  orig: 37, 25
+  offset: 0, 0
+  index: -1
+呆毛
+  rotate: false
+  xy: 869, 53
+  size: 38, 48
+  orig: 38, 48
+  offset: 0, 0
+  index: -1
+嘴巴
+  rotate: true
+  xy: 940, 78
+  size: 41, 39
+  orig: 41, 39
+  offset: 0, 0
+  index: -1
+头
+  rotate: true
+  xy: 711, 169
+  size: 294, 271
+  orig: 294, 271
+  offset: 0, 0
+  index: -1
+身体
+  rotate: true
+  xy: 2, 2
+  size: 461, 546
+  orig: 461, 546
+  offset: 0, 0
+  index: -1
+链条
+  rotate: true
+  xy: 711, 33
+  size: 69, 97
+  orig: 69, 97
+  offset: 0, 0
+  index: -1
+闭眼
+  rotate: false
+  xy: 711, 104
+  size: 156, 63
+  orig: 156, 63
+  offset: 0, 0
+  index: -1
+麦克风
+  rotate: false
+  xy: 550, 27
+  size: 159, 436
+  orig: 159, 436
+  offset: 0, 0
+  index: -1

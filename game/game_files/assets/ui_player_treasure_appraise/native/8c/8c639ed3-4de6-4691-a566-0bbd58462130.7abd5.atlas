@@ -1,0 +1,41 @@
+
+zh.png
+size: 694,378
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ku
+  rotate: true
+  xy: 565, 276
+  size: 100, 127
+  orig: 100, 127
+  offset: 0, 0
+  index: -1
+liusu
+  rotate: true
+  xy: 565, 41
+  size: 29, 123
+  orig: 29, 123
+  offset: 0, 0
+  index: -1
+nu
+  rotate: true
+  xy: 565, 174
+  size: 100, 127
+  orig: 100, 127
+  offset: 0, 0
+  index: -1
+xiao
+  rotate: true
+  xy: 565, 72
+  size: 100, 127
+  orig: 100, 127
+  offset: 0, 0
+  index: -1
+zhenghuan1
+  rotate: true
+  xy: 2, 2
+  size: 374, 561
+  orig: 374, 561
+  offset: 0, 0
+  index: -1

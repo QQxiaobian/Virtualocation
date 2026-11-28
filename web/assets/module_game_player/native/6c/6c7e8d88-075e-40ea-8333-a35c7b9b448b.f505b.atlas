@@ -1,0 +1,167 @@
+
+pd.png
+size: 511,530
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img01
+  rotate: true
+  xy: 350, 86
+  size: 57, 102
+  orig: 58, 102
+  offset: 1, 0
+  index: -1
+img02
+  rotate: false
+  xy: 2, 23
+  size: 148, 81
+  orig: 149, 82
+  offset: 1, 0
+  index: -1
+img03.
+  rotate: false
+  xy: 413, 396
+  size: 86, 132
+  orig: 87, 135
+  offset: 1, 1
+  index: -1
+img04
+  rotate: false
+  xy: 454, 82
+  size: 55, 67
+  orig: 56, 68
+  offset: 1, 0
+  index: -1
+img05
+  rotate: false
+  xy: 454, 151
+  size: 55, 74
+  orig: 55, 75
+  offset: 0, 1
+  index: -1
+img06
+  rotate: false
+  xy: 213, 404
+  size: 198, 124
+  orig: 198, 125
+  offset: 0, 1
+  index: -1
+img07
+  rotate: false
+  xy: 2, 193
+  size: 155, 85
+  orig: 155, 87
+  offset: 0, 1
+  index: -1
+img08
+  rotate: false
+  xy: 159, 242
+  size: 43, 36
+  orig: 46, 37
+  offset: 1, 0
+  index: -1
+img09
+  rotate: true
+  xy: 346, 28
+  size: 56, 100
+  orig: 57, 100
+  offset: 1, 0
+  index: -1
+img12
+  rotate: false
+  xy: 287, 39
+  size: 57, 95
+  orig: 57, 96
+  offset: 0, 0
+  index: -1
+img13
+  rotate: false
+  xy: 213, 233
+  size: 148, 81
+  orig: 149, 81
+  offset: 1, 0
+  index: -1
+img14
+  rotate: true
+  xy: 367, 309
+  size: 85, 137
+  orig: 86, 137
+  offset: 0, 0
+  index: -1
+img15
+  rotate: false
+  xy: 363, 227
+  size: 146, 80
+  orig: 149, 81
+  offset: 1, 1
+  index: -1
+img16
+  rotate: false
+  xy: 2, 280
+  size: 209, 122
+  orig: 209, 126
+  offset: 0, 2
+  index: -1
+img17
+  rotate: false
+  xy: 2, 106
+  size: 152, 85
+  orig: 153, 87
+  offset: 1, 0
+  index: -1
+img18
+  rotate: false
+  xy: 213, 316
+  size: 152, 86
+  orig: 154, 87
+  offset: 1, 0
+  index: -1
+img19
+  rotate: false
+  xy: 2, 404
+  size: 209, 124
+  orig: 211, 124
+  offset: 0, 0
+  index: -1
+img20
+  rotate: false
+  xy: 152, 2
+  size: 103, 81
+  orig: 103, 82
+  offset: 0, 1
+  index: -1
+img21
+  rotate: true
+  xy: 159, 159
+  size: 72, 129
+  orig: 134, 130
+  offset: 62, 1
+  index: -1
+img22
+  rotate: true
+  xy: 156, 85
+  size: 72, 129
+  orig: 73, 130
+  offset: 1, 1
+  index: -1
+img23
+  rotate: false
+  xy: 290, 136
+  size: 58, 95
+  orig: 59, 96
+  offset: 1, 1
+  index: -1
+img24
+  rotate: false
+  xy: 350, 145
+  size: 102, 80
+  orig: 103, 81
+  offset: 1, 1
+  index: -1
+img25
+  rotate: false
+  xy: 448, 15
+  size: 53, 65
+  orig: 55, 68
+  offset: 1, 2
+  index: -1

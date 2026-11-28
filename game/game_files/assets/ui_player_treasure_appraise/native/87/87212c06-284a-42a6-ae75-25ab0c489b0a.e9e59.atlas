@@ -1,0 +1,48 @@
+
+nz.png
+size: 681,291
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fadaiL
+  rotate: true
+  xy: 606, 71
+  size: 86, 70
+  orig: 86, 70
+  offset: 0, 0
+  index: -1
+fadaiR
+  rotate: false
+  xy: 550, 33
+  size: 54, 124
+  orig: 54, 124
+  offset: 0, 0
+  index: -1
+ku
+  rotate: false
+  xy: 419, 159
+  size: 129, 130
+  orig: 129, 130
+  offset: 0, 0
+  index: -1
+nezha1
+  rotate: true
+  xy: 2, 2
+  size: 287, 415
+  orig: 332, 445
+  offset: 20, 0
+  index: -1
+nu
+  rotate: false
+  xy: 419, 27
+  size: 129, 130
+  orig: 129, 130
+  offset: 0, 0
+  index: -1
+xiao
+  rotate: false
+  xy: 550, 159
+  size: 129, 130
+  orig: 129, 130
+  offset: 0, 0
+  index: -1

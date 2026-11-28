@@ -1,0 +1,55 @@
+
+签到.png
+size: 300,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+!
+  rotate: false
+  xy: 262, 18
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+qd1
+  rotate: true
+  xy: 228, 7
+  size: 47, 32
+  orig: 47, 32
+  offset: 0, 0
+  index: -1
+qd2
+  rotate: false
+  xy: 215, 56
+  size: 63, 33
+  orig: 63, 33
+  offset: 0, 0
+  index: -1
+qd3
+  rotate: false
+  xy: 130, 55
+  size: 83, 87
+  orig: 83, 87
+  offset: 0, 0
+  index: -1
+图层 1
+  rotate: false
+  xy: 2, 10
+  size: 126, 132
+  orig: 126, 132
+  offset: 0, 0
+  index: -1
+图层 2
+  rotate: false
+  xy: 215, 91
+  size: 72, 51
+  orig: 72, 51
+  offset: 0, 0
+  index: -1
+图层 3
+  rotate: false
+  xy: 130, 2
+  size: 96, 51
+  orig: 96, 51
+  offset: 0, 0
+  index: -1

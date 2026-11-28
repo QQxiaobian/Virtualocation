@@ -1,0 +1,132 @@
+
+sp_unreasonable_circle.png
+size: 1015,102
+format: RGBA8888
+filter: Nearest,Nearest
+repeat: none
+mark_1
+  rotate: false
+  xy: 113, 0
+  size: 20, 3
+  orig: 111, 50
+  offset: 52, 47
+  index: -1
+mark_10
+  rotate: false
+  xy: 0, 52
+  size: 111, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_11
+  rotate: false
+  xy: 113, 52
+  size: 111, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_12
+  rotate: false
+  xy: 226, 52
+  size: 111, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_13
+  rotate: false
+  xy: 339, 52
+  size: 111, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_14
+  rotate: false
+  xy: 452, 52
+  size: 111, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_15
+  rotate: false
+  xy: 565, 52
+  size: 111, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_16
+  rotate: false
+  xy: 678, 52
+  size: 111, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_17
+  rotate: false
+  xy: 791, 52
+  size: 111, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_18
+  rotate: false
+  xy: 904, 52
+  size: 111, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_2
+  rotate: false
+  xy: 226, 0
+  size: 43, 8
+  orig: 111, 50
+  offset: 29, 42
+  index: -1
+mark_3
+  rotate: false
+  xy: 339, 0
+  size: 64, 19
+  orig: 111, 50
+  offset: 8, 31
+  index: -1
+mark_4
+  rotate: false
+  xy: 452, 0
+  size: 72, 34
+  orig: 111, 50
+  offset: 0, 16
+  index: -1
+mark_5
+  rotate: false
+  xy: 565, 0
+  size: 72, 45
+  orig: 111, 50
+  offset: 0, 5
+  index: -1
+mark_6
+  rotate: false
+  xy: 678, 0
+  size: 72, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_7
+  rotate: false
+  xy: 791, 0
+  size: 72, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_8
+  rotate: false
+  xy: 904, 0
+  size: 84, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1
+mark_9
+  rotate: false
+  xy: 0, 0
+  size: 102, 50
+  orig: 111, 50
+  offset: 0, 0
+  index: -1

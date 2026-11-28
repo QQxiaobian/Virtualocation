@@ -1,0 +1,13 @@
+
+luoye.png
+size: 257,210
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img01
+  rotate: false
+  xy: 2, 2
+  size: 253, 206
+  orig: 266, 228
+  offset: 9, 15
+  index: -1

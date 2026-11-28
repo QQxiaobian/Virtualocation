@@ -1,0 +1,34 @@
+
+dy.png
+size: 784,469
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ZY
+  rotate: true
+  xy: 2, 2
+  size: 465, 549
+  orig: 496, 591
+  offset: 11, 0
+  index: -1
+nu
+  rotate: true
+  xy: 553, 186
+  size: 140, 225
+  orig: 140, 225
+  offset: 0, 0
+  index: -1
+pa
+  rotate: true
+  xy: 553, 328
+  size: 139, 227
+  orig: 139, 227
+  offset: 0, 0
+  index: -1
+xiao
+  rotate: true
+  xy: 553, 49
+  size: 135, 229
+  orig: 135, 229
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,55 @@
+
+explosion.png
+size: 472,305
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+img01
+  rotate: false
+  xy: 305, 42
+  size: 67, 64
+  orig: 67, 64
+  offset: 0, 0
+  index: -1
+img02
+  rotate: false
+  xy: 305, 42
+  size: 67, 64
+  orig: 67, 64
+  offset: 0, 0
+  index: -1
+img03
+  rotate: false
+  xy: 305, 42
+  size: 67, 64
+  orig: 67, 64
+  offset: 0, 0
+  index: -1
+img04
+  rotate: false
+  xy: 305, 42
+  size: 67, 64
+  orig: 67, 64
+  offset: 0, 0
+  index: -1
+img05
+  rotate: false
+  xy: 374, 44
+  size: 65, 62
+  orig: 65, 62
+  offset: 0, 0
+  index: -1
+imgquan01
+  rotate: false
+  xy: 2, 2
+  size: 301, 301
+  orig: 303, 303
+  offset: 1, 1
+  index: -1
+light
+  rotate: true
+  xy: 305, 108
+  size: 195, 165
+  orig: 195, 165
+  offset: 0, 0
+  index: -1

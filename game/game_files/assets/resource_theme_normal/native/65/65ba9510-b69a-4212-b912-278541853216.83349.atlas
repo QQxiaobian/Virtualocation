@@ -1,0 +1,48 @@
+
+解锁全部.png
+size: 107,278
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jsqb1
+  rotate: false
+  xy: 2, 249
+  size: 93, 27
+  orig: 93, 27
+  offset: 0, 0
+  index: -1
+jsqb2
+  rotate: false
+  xy: 46, 120
+  size: 59, 49
+  orig: 59, 49
+  offset: 0, 0
+  index: -1
+jsqb3
+  rotate: false
+  xy: 46, 2
+  size: 50, 37
+  orig: 50, 37
+  offset: 0, 0
+  index: -1
+图层 2
+  rotate: true
+  xy: 2, 27
+  size: 142, 42
+  orig: 142, 42
+  offset: 0, 0
+  index: -1
+图层 3
+  rotate: false
+  xy: 2, 171
+  size: 91, 76
+  orig: 91, 76
+  offset: 0, 0
+  index: -1
+图层 4
+  rotate: true
+  xy: 46, 41
+  size: 77, 58
+  orig: 77, 58
+  offset: 0, 0
+  index: -1

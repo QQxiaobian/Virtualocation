@@ -1,0 +1,55 @@
+
+bomb.png
+size: 487,743
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+图层 3
+  rotate: false
+  xy: 250, 2
+  size: 128, 119
+  orig: 128, 119
+  offset: 0, 0
+  index: -1
+图层 4
+  rotate: true
+  xy: 257, 123
+  size: 174, 183
+  orig: 174, 183
+  offset: 0, 0
+  index: -1
+图层 5
+  rotate: true
+  xy: 262, 299
+  size: 213, 218
+  orig: 213, 218
+  offset: 0, 0
+  index: -1
+图层 6
+  rotate: true
+  xy: 262, 514
+  size: 227, 223
+  orig: 227, 223
+  offset: 0, 0
+  index: -1
+图层 7
+  rotate: false
+  xy: 2, 4
+  size: 246, 236
+  orig: 246, 236
+  offset: 0, 0
+  index: -1
+图层 8
+  rotate: false
+  xy: 2, 242
+  size: 253, 247
+  orig: 253, 247
+  offset: 0, 0
+  index: -1
+图层 9
+  rotate: false
+  xy: 2, 491
+  size: 258, 250
+  orig: 258, 250
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,34 @@
+
+未标题-1.png
+size: 276,137
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dian1
+  rotate: false
+  xy: 243, 102
+  size: 31, 33
+  orig: 31, 34
+  offset: 0, 1
+  index: -1
+dian2
+  rotate: false
+  xy: 243, 66
+  size: 30, 34
+  orig: 30, 34
+  offset: 0, 0
+  index: -1
+dian3
+  rotate: false
+  xy: 243, 31
+  size: 30, 33
+  orig: 30, 34
+  offset: 0, 0
+  index: -1
+taicikuang
+  rotate: false
+  xy: 2, 2
+  size: 239, 133
+  orig: 239, 133
+  offset: 0, 0
+  index: -1

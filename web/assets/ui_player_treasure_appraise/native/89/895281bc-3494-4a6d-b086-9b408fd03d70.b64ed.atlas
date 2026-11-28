@@ -1,0 +1,34 @@
+
+HYF.png
+size: 831,426
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huyifei
+  rotate: true
+  xy: 2, 2
+  size: 422, 669
+  orig: 422, 669
+  offset: 0, 0
+  index: -1
+ku
+  rotate: true
+  xy: 673, 304
+  size: 120, 156
+  orig: 120, 156
+  offset: 0, 0
+  index: -1
+nu
+  rotate: true
+  xy: 673, 61
+  size: 119, 156
+  orig: 119, 156
+  offset: 0, 0
+  index: -1
+xiao
+  rotate: true
+  xy: 673, 182
+  size: 120, 156
+  orig: 120, 156
+  offset: 0, 0
+  index: -1

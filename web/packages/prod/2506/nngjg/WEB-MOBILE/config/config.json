@@ -1,0 +1,82 @@
+{
+  "bd": {
+    "level": 2,
+    "0.0.1": 3,
+    "0.0.2": 3,
+    "0.0.2.1": 3,
+    "0.0.3": 3,
+    "0.0.3.1": 3,
+    "0.0.3.2": 3,
+    "0.0.3.c1": 3,
+    "0.0.3.3": 3,
+    "0.0.4": 3,
+    "0.0.5": 3,
+    "0.0.6": 3,
+    "0.0.7": 3,
+    "0.0.8": 3,
+    "0.0.9": 3
+  },
+  "levelVisibleConfig": [
+    {
+      "audit": false,
+      "search": false,
+      "scan": false,
+      "title": "情深深拼图",
+      "date": null
+    },
+    {
+      "audit": false,
+      "search": false,
+      "scan": false,
+      "title": "三生三世群像",
+      "date": null
+    },
+    {
+      "audit": false,
+      "search": false,
+      "scan": false,
+      "title": "上错花轿群像",
+      "date": null
+    },
+    {
+      "audit": false,
+      "search": false,
+      "scan": false,
+      "title": "庆有余年群像",
+      "date": "2025-12-31 00:00:00"
+    },
+    {
+      "audit": false,
+      "search": false,
+      "scan": false,
+      "title": "平贵宝钏群像",
+      "date": "2025-12-31 00:00:00"
+    }
+  ],
+  "modeVisibleConfig": [
+    {
+      "audit": false,
+      "search": false,
+      "scan": false,
+      "title": "脑洞猜猜"
+    },
+    {
+      "audit": false,
+      "search": false,
+      "scan": false,
+      "title": "脑洞配对"
+    },
+    {
+      "audit": false,
+      "search": false,
+      "scan": false,
+      "title": "关系找找"
+    },
+    {
+      "audit": false,
+      "search": false,
+      "scan": false,
+      "title": "看图消消"
+    }
+  ]
+}
